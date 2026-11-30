@@ -1,23 +1,23 @@
 <<<<<<< HEAD
-http://localhost:3000
-Acesse para testar e mande um email para o amanita.
-crie um env e coloque suas credenciais do mailtrap
-veja tudo em sandbox.
+http://localhost:3000<br>
+Acesse para testar e mande um email para o amanita.<br>
+crie um env e coloque suas credenciais do mailtrap<br>
+veja tudo em sandbox.<br><br>
 
 
-o modelo do env
-PORT=3000
-SMTP_HOST=  pegue na sandbox
-SMTP_PORT=587 deixe padrão
-SMTP_USER=coloque o user da sandbox
-SMTP_PASS=selecione a senha na sandbox
-MAILTRAP_TOKEN=crie um em api tokens
-EMAIL_FROM=coloque um email exemplo padrão
-EMAIL_TO=coloque seu email do mail trap
-RECAPTCHA_SECRET_KEY=coloque sua chave criada no recapcha google
-MAILTRAP_SANDBOX_ID=a id do sandbox na barra de endereço do navegador
-ACCOUNT_ID=seu id encontrado em configurações
+o modelo do env<br>
+PORT=3000<br>
+SMTP_HOST=  pegue na sandbox<br>
+SMTP_PORT=587 deixe padrão<br>
+SMTP_USER=coloque o user da sandbox<br>
+SMTP_PASS=selecione a senha na sandbox<br>
+MAILTRAP_TOKEN=crie um em api tokens<br>
+EMAIL_FROM=coloque um email exemplo padrão<br>
+EMAIL_TO=coloque seu email do mail trap<br>
+RECAPTCHA_SECRET_KEY=coloque sua chave criada no recapcha google<br>
+MAILTRAP_SANDBOX_ID=a id do sandbox na barra de endereço do navegador<br>
+ACCOUNT_ID=seu id encontrado em configurações<br><br>
 
 =======
 # formulario-contato
->>>>>>> 78d3bd82f723907748fba2e2c3b4124078936311
+>>>>>>> 
